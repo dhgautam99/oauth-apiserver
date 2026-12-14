@@ -1,8 +1,6 @@
 module github.com/openshift/oauth-apiserver
 
-go 1.22.0
-
-toolchain go1.22.1
+go 1.23.0
 
 require (
 	github.com/MakeNowJust/heredoc v1.0.0
